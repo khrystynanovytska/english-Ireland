@@ -111,7 +111,7 @@ export function WelcomePage({
             <div className="h-full min-h-[280px] sm:min-h-[360px] rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
               {!heroImgError ? (
                 <img
-                  src="/src/assets/images/hero_language_studio_1796024588122.jpg"
+                  src={`${import.meta.env.BASE_URL}src/assets/images/hero_language_studio_1796024588122.jpg`}
                   alt="Сучасне робоче місце для вивчення англійської мови із зошитом та навушниками"
                   referrerPolicy="no-referrer"
                   onError={() => setHeroImgError(true)}
@@ -244,7 +244,7 @@ export function WelcomePage({
             <div className="lg:col-span-4 rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
               {!listenImgError ? (
                 <img
-                  src="/src/assets/images/welcome_listening_practice_1796024589145.jpg"
+                  src={`${import.meta.env.BASE_URL}src/assets/images/welcome_listening_practice_1796024589145.jpg`}
                   alt="Навушники та навчальний посібник для практики аудіювання"
                   referrerPolicy="no-referrer"
                   onError={() => setListenImgError(true)}
@@ -260,7 +260,7 @@ export function WelcomePage({
             <div className="lg:col-span-4 rounded-xl overflow-hidden border border-slate-200 bg-slate-100">
               {!speakImgError ? (
                 <img
-                  src="/src/assets/images/welcome_speaking_studio_1796024589185.jpg"
+                  src={`${import.meta.env.BASE_URL}src/assets/images/welcome_speaking_studio_1796024589185.jpg`}
                   alt="Двоє студентів спілкуються англійською мовою за столом"
                   referrerPolicy="no-referrer"
                   onError={() => setSpeakImgError(true)}
