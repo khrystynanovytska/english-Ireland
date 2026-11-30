@@ -1,0 +1,6 @@
+{
+  "name": "Мовний Простір — Курс англійської мови",
+  "description": "Повноцінний навчальний портал англійської мови з вітальною сторінкою та уроками у структурі: пояснення, 60 завдань, аудіювання та говоріння.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
